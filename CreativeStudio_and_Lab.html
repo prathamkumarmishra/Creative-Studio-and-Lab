@@ -8,9 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
-  /* ============================================================
-     CSS VARIABLES & RESET
-  ============================================================ */
+  
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
@@ -48,16 +46,12 @@
   img { display: block; max-width: 100%; }
   a { text-decoration: none; color: inherit; }
 
-  /* ============================================================
-     SCROLLBAR
-  ============================================================ */
+  
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: var(--bg-void); }
   ::-webkit-scrollbar-thumb { background: var(--blue-mid); border-radius: 10px; }
 
-  /* ============================================================
-     NOISE TEXTURE OVERLAY
-  ============================================================ */
+  
   body::before {
     content: '';
     position: fixed; inset: 0;
@@ -65,9 +59,7 @@
     pointer-events: none; z-index: 999; opacity: 0.5;
   }
 
-  /* ============================================================
-     TYPOGRAPHY
-  ============================================================ */
+  
   .display-xl {
     font-family: var(--font-display);
     font-size: clamp(3rem, 8vw, 7rem);
@@ -116,9 +108,7 @@
     50% { opacity:0.4; transform:scale(1.4); }
   }
 
-  /* ============================================================
-     BUTTONS
-  ============================================================ */
+  
   .btn {
     display: inline-flex;
     align-items: center;
@@ -178,9 +168,7 @@
   }
   .btn svg { width:18px; height:18px; flex-shrink:0; }
 
-  /* ============================================================
-     GLASS CARD
-  ============================================================ */
+  
   .glass {
     background: rgba(255,255,255,0.03);
     -webkit-backdrop-filter: blur(20px);
@@ -314,9 +302,7 @@
   }
   .mobile-menu a:hover { color: var(--text-primary); }
 
-  /* ============================================================
-     SECTION WRAPPER
-  ============================================================ */
+  
   .section {
     position: relative;
     padding: clamp(5rem, 10vw, 9rem) 5%;
@@ -339,9 +325,7 @@
     margin-right: auto;
   }
 
-  /* ============================================================
-     SCROLL REVEAL
-  ============================================================ */
+ 
   .reveal {
     opacity: 0;
     transform: translateY(40px);
@@ -358,9 +342,7 @@
   .reveal-delay-4 { transition-delay: 0.4s; }
   .reveal-delay-5 { transition-delay: 0.5s; }
 
-  /* ============================================================
-     1. HERO
-  ============================================================ */
+  
   #hero {
     min-height: 100vh;
     display: flex;
@@ -1774,4 +1756,5 @@
   });
 </script>
 </body>
+
 </html>
